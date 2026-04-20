@@ -1,5 +1,5 @@
 # 🏦 FinanceIQ — Smart Personal Finance Management System
-## Complete Setup Guide (For Beginners — No Coding Experience Needed)
+## Complete Setup Guide
 
 ---
 
